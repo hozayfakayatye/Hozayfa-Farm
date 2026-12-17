@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: #12201a;
+  overscroll-behavior: none;
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #e9a23b;
+  color: #12201a;
+}
+
+:focus-visible {
+  outline: 2px solid #e9a23b;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.glass {
+  background: rgba(18, 32, 26, 0.62);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(246, 236, 214, 0.14);
+}
+
+.btn-gold {
+  background: #e9a23b;
+  color: #12201a;
+  font-weight: 600;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s;
+}
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(233, 162, 59, 0.35);
+  background: #f0b254;
+}
+.btn-gold:active {
+  transform: scale(0.97);
+}
+
+.touch-btn {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.panel-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #6a9a3f transparent;
+}
+
+.sign-board {
+  font-family: var(--font-display), Georgia, serif;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  color: #f6ecd6;
+  background: linear-gradient(180deg, #6f4a2c, #55371f);
+  border: 3px solid #3b2514;
+  border-radius: 6px;
+  padding: 10px 22px;
+  font-weight: 700;
+  font-size: 22px;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.5);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+
+.loc-label {
+  pointer-events: none;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  color: #f6ecd6;
+  background: rgba(18, 32, 26, 0.72);
+  border: 1px solid rgba(233, 162, 59, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
